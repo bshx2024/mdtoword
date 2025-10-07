@@ -1,0 +1,19 @@
+{
+  "name": "markdown-to-word-converter",
+  "version": "1.0.0",
+  "description": "A web application to convert Markdown files to Word documents",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "test:backend": "cd backend && npm test",
+    "clean": "rm -rf backend/node_modules frontend/node_modules"
+  },
+  "keywords": ["markdown", "word", "converter", "docx"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

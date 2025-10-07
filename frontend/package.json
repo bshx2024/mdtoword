@@ -1,0 +1,17 @@
+{
+  "name": "markdown-to-word-converter-frontend",
+  "version": "1.0.0",
+  "description": "Frontend interface for Markdown to Word converter",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --host=localhost",
+    "build": "echo 'No build process needed for vanilla JS'",
+    "test": "echo 'Frontend tests to be implemented'"
+  },
+  "keywords": ["markdown", "word", "converter", "frontend"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
